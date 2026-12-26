@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ferrous M0 screens (fake data)</title>
+<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="screens.css">
+</head>
+<body>
+<main class="gallery">
+<header>
+  <h1>Ferrous: M0 theme and screens (fake data)</h1>
+  <p class="note">Static HTML mock of the PLAN.md screens, rendered in Chromium at real dp sizes (phone 390x844, tablet 1024x640). Not the Android build: no Compose, WebView or Rust behavior is implemented. Colors and sizes come only from theme.css. Icons are Lucide (ISC).</p>
+</header>
+
+<!-- 1. Browsing -->
+<section>
+<h2>1. Browsing (bottom bar): light, dark</h2>
+<div class="pair">
+<figure>
+<div class="device phone shot" data-theme="light" id="browse-light"><div class="col">
+  <div class="status"></div>
+  <div class="grow page">
+    <div class="fake-img"></div>
+    <h3>Old copper, slowly green</h3>
+    <p>Verdigris is the patina that forms on copper and bronze as it weathers. It is a sign of age that many people find calm.</p>
+    <p>Ferrous keeps the page itself quiet: no feed, no nagging, and nothing between you and the text.</p>
+    <p>Scroll down and the bar folds into a thin strip. Scroll up and it comes back.</p>
+  </div>
+  <div class="bottombar">
+    <div class="urlbar"><div class="gauge"></div>
+      <span class="i secure">{{icon:lock}}</span>
+      <div class="host">example.com</div>
+      <span class="i muted">{{icon:rotate-cw}}</span>
+    </div>
+    <div class="toolbar">
+      <button class="ibtn disabled" aria-label="Back">{{icon:arrow-left}}</button>
+      <button class="ibtn disabled" aria-label="Forward">{{icon:arrow-right}}</button>
+      <button class="ibtn" aria-label="New tab">{{icon:plus}}</button>
+      <button class="ibtn" aria-label="Tabs, 3 open">{{icon:copy}}<span class="badge">3</span></button>
+      <button class="ibtn" aria-label="Menu">{{icon:ellipsis-vertical}}</button>
+    </div>
+  </div>
+</div></div>
+<div class="cap">Light: the tint fills the address bar as the page loads (about 64%).</div>
+</figure>
+
+<figure>
+<div class="device phone shot" data-theme="dark" id="browse-dark"><div class="col">
+  <div class="status"></div>
+  <div class="grow page">
+    <div class="fake-img"></div>
+    <h3>Old copper, slowly green</h3>
+    <p>Verdigris is the patina that forms on copper and bronze as it weathers. It is a sign of age that many people find calm.</p>
+    <p>Ferrous keeps the page itself quiet: no feed, no nagging, and nothing between you and the text.</p>
+  </div>
+  <div class="bottombar">
+    <div class="urlbar"><div class="gauge" style="width:100%"></div>
+      <span class="i secure">{{icon:lock}}</span>
+      <div class="host">example.com</div>
+      <span class="i muted">{{icon:x}}</span>
+    </div>
+    <div class="toolbar">
+      <button class="ibtn" aria-label="Back">{{icon:arrow-left}}</button>
+      <button class="ibtn disabled" aria-label="Forward">{{icon:arrow-right}}</button>
+      <button class="ibtn" aria-label="New tab">{{icon:plus}}</button>
+      <button class="ibtn" aria-label="Tabs, 3 open">{{icon:copy}}<span class="badge">3</span></button>
+      <button class="ibtn" aria-label="Menu">{{icon:ellipsis-vertical}}</button>
+    </div>
+  </div>
+</div></div>
+<div class="cap">Dark: page loaded, tint at full width.</div>
+</figure>
+</div>
+</section>
+
+<!-- 2. Scrolled and top bar -->
+<section>
+<h2>2. Scrolled strip and top-bar setting</h2>
+<div class="pair">
+<figure>
+<div class="device phone shot" data-theme="light" id="browse-scrolled-light"><div class="col">
+  <div class="status"></div>
+  <div class="grow page">
+    <div class="fake-img"></div>
+    <h3>Old copper, slowly green</h3>
+    <p>Verdigris is the patina that forms on copper and bronze as it weathers. It is a sign of age that many people find calm.</p>
+    <p>Scrolling down folds the bar into this strip. Scrolling up brings the full bar back.</p>
+    <p>Long articles keep the strip out of the way of the text.</p>
+  </div>
+  <div class="strip" style="position:absolute"><span class="i secure">{{icon:lock}}</span><b>example.com</b><span class="muted">Connected</span></div>
+</div></div>
+<div class="cap">Scrolled down: thin domain strip.</div>
+</figure>
+<figure>
+<div class="device phone shot" data-theme="light" id="browse-topbar-light"><div class="col">
+  <div class="status"></div>
+  <div class="topbar">
+    <button class="ibtn" aria-label="Back">{{icon:arrow-left}}</button>
+    <div class="urlbar" style="margin:0;flex:1;height:44px"><span class="i secure">{{icon:lock}}</span><div class="host">example.com</div><span class="i muted">{{icon:rotate-cw}}</span></div>
+    <button class="ibtn" aria-label="Menu">{{icon:ellipsis-vertical}}</button>
+  </div>
+  <div class="grow page">
+    <div class="fake-img"></div>
+    <h3>Old copper, slowly green</h3>
+    <p>With the bar set to the top, the thumb reaches less easily, so the setting is off by default.</p>
+  </div>
+</div></div>
+<div class="cap">Setting: bar at top.</div>
+</figure>
+</div>
+</section>
+
+<!-- 3. Address editing -->
+<section>
+<h2>3. Address editing: light, dark</h2>
+<div class="pair">
+<figure>
+<div class="device phone shot" data-theme="light" id="address-light"><div class="col">
+  <div class="status"></div>
+  <div class="edit-top">
+    <button class="ibtn" aria-label="Cancel">{{icon:arrow-left}}</button>
+    <div class="field">exa<span class="caret"></span></div>
+  </div>
+  <div class="actions">
+    <button class="chip primary">{{icon:clipboard-paste}} Paste and go</button>
+    <button class="chip">{{icon:copy}} Copy URL</button>
+    <button class="chip">{{icon:share}} Share</button>
+  </div>
+  <div class="sugg-head">Search with Google</div>
+  <div class="lrow"><span class="i">{{icon:search}}</span><div class="main"><div class="t">exa</div></div><span class="i muted">{{icon:arrow-right}}</span></div>
+  <div class="sugg-head">Open tabs</div>
+  <div class="lrow"><span class="i">{{icon:copy}}</span><div class="main"><div class="t">Example Domain</div><div class="s">example.com</div></div></div>
+  <div class="sugg-head">Bookmarks</div>
+  <div class="lrow"><span class="i">{{icon:bookmark}}</span><div class="main"><div class="t">Example Domain</div><div class="s">example.com</div></div></div>
+  <div class="sugg-head">History</div>
+  <div class="lrow"><span class="i">{{icon:history}}</span><div class="main"><div class="t">example.org/docs</div><div class="s">Yesterday</div></div></div>
+  <div class="lrow"><span class="i">{{icon:history}}</span><div class="main"><div class="t">example.net</div><div class="s">Monday</div></div></div>
+  <div class="kb">
+    <div class="keys">
+      <div class="key">q</div><div class="key">w</div><div class="key">e</div><div class="key">r</div><div class="key">t</div><div class="key">y</div><div class="key">u</div><div class="key">i</div><div class="key">o</div><div class="key">p</div>
+      <div class="key">a</div><div class="key">s</div><div class="key">d</div><div class="key">f</div><div class="key">g</div><div class="key">h</div><div class="key">j</div><div class="key">k</div><div class="key">l</div><div class="key">.</div>
+    </div>
+  </div>
+</div></div>
+<div class="cap">Typed text first, then open tabs, bookmarks, history.</div>
+</figure>
+<figure>
+<div class="device phone shot" data-theme="dark" id="address-dark"><div class="col">
+  <div class="status"></div>
+  <div class="edit-top">
+    <button class="ibtn" aria-label="Cancel">{{icon:arrow-left}}</button>
+    <div class="field" style="border-color:var(--accent)">https://example.com/docs<span class="caret"></span></div>
+  </div>
+  <div class="actions">
+    <button class="chip primary">{{icon:clipboard-paste}} Paste and go</button>
+    <button class="chip">{{icon:copy}} Copy URL</button>
+    <button class="chip">{{icon:share}} Share</button>
+  </div>
+  <div class="sugg-head">Open tabs</div>
+  <div class="lrow"><span class="i">{{icon:copy}}</span><div class="main"><div class="t">Example Domain</div><div class="s">example.com</div></div></div>
+  <div class="sugg-head">History</div>
+  <div class="lrow"><span class="i">{{icon:history}}</span><div class="main"><div class="t">example.com/docs/setup</div><div class="s">Today, 09:12</div></div></div>
+</div></div>
+<div class="cap">Full URL while editing.</div>
+</figure>
+</div>
+</section>
+
+<!-- 4. New tab -->
+<section>
+<h2>4. New tab: light, dark, empty state</h2>
+<div class="pair">
+<figure>
+<div class="device phone shot" data-theme="light" id="newtab-light"><div class="col">
+  <div class="status"></div>
+  <div class="newtab">
+    <div class="searchbox"><span class="i">{{icon:search}}</span>Search or type a URL</div>
+    <div class="grid4">
+      <div class="site"><div class="tile">E</div><div class="lbl">Example</div></div>
+      <div class="site"><div class="tile">W</div><div class="lbl">Wiki</div></div>
+      <div class="site"><div class="tile">N</div><div class="lbl">News notes</div></div>
+      <div class="site"><div class="tile">M</div><div class="lbl">Maps</div></div>
+      <div class="site"><div class="tile">B</div><div class="lbl">Bank</div></div>
+      <div class="site"><div class="tile">T</div><div class="lbl">Transit</div></div>
+      <div class="site"><div class="tile">R</div><div class="lbl">Recipes</div></div>
+      <div class="site"><div class="tile">D</div><div class="lbl">Docs</div></div>
+    </div>
+  </div>
+</div></div>
+<div class="cap">Eight pinned sites, four columns.</div>
+</figure>
+<figure>
+<div class="device phone shot" data-theme="dark" id="newtab-empty-dark"><div class="col">
+  <div class="status"></div>
+  <div class="newtab">
+    <div class="searchbox"><span class="i">{{icon:search}}</span>Search or type a URL</div>
+    <div class="empty">Pin a site from the menu to see it here.</div>
+  </div>
+</div></div>
+<div class="cap">Empty state.</div>
+</figure>
+</div>
+</section>
+
+<!-- 5. Tab switcher -->
+<section>
+<h2>5. Tab switcher: normal, private</h2>
+<div class="pair">
+<figure>
+<div class="device phone shot" data-theme="light" id="tabs-light"><div class="col">
+  <div class="status"></div>
+  <div class="tswitch-top"><span class="title">Tabs</span><button class="ibtn" aria-label="Close all">{{icon:trash-2}}</button></div>
+  <div class="seg"><div class="on">Normal</div><div>Private</div></div>
+  <div class="searchbox" style="margin:0 16px 12px">{{icon:search}}<span>Search tabs</span></div>
+  <div class="grow tabgrid">
+    <div class="tcard"><div class="thumb"><div class="line" style="top:20px"></div><div class="line" style="top:36px;width:60%"></div></div><div class="meta"><span>Example Domain</span><span class="i muted" style="width:20px;height:20px">{{icon:x}}</span></div></div>
+    <div class="tcard"><div class="thumb"><div class="line" style="top:20px;width:70%"></div><div class="line" style="top:36px"></div></div><div class="meta"><span>Recipes: rye bread</span><span class="i muted" style="width:20px;height:20px">{{icon:x}}</span></div></div>
+    <div class="tcard"><div class="thumb"><div class="line" style="top:24px;width:50%"></div></div><div class="meta"><span>Transit times</span><span class="i muted" style="width:20px;height:20px">{{icon:x}}</span></div></div>
+    <div class="tcard"><div class="thumb"><div class="line" style="top:20px"></div></div><div class="meta"><span>Docs, setup guide</span><span class="i muted" style="width:20px;height:20px">{{icon:x}}</span></div></div>
+  </div>
+  <div class="actions" style="justify-content:space-between;border-top:1px solid var(--divider)">
+    <button class="btn text">Undo</button>
+    <button class="btn primary">{{icon:plus}} New tab</button>
+  </div>
+</div></div>
+<div class="cap">Two columns. Swipe to close shows Undo (shown here as the snackbar action).</div>
+</figure>
+<figure>
+<div class="device phone shot" data-theme="private" id="tabs-private"><div class="col">
+  <div class="status"></div>
+  <div class="tswitch-top"><span class="title">Tabs</span><button class="ibtn" aria-label="Close all">{{icon:trash-2}}</button></div>
+  <div class="seg"><div>Normal</div><div class="on">Private</div></div>
+  <div class="searchbox" style="margin:0 16px 12px">{{icon:search}}<span>Search tabs</span></div>
+  <div class="grow tabgrid">
+    <div class="tcard"><div class="thumb"><div class="line" style="top:20px"></div></div><div class="meta"><span>Clinic hours</span><span class="i muted" style="width:20px;height:20px">{{icon:x}}</span></div></div>
+    <div class="tcard"><div class="thumb"><div class="line" style="top:24px;width:65%"></div></div><div class="meta"><span>Gift ideas</span><span class="i muted" style="width:20px;height:20px">{{icon:x}}</span></div></div>
+  </div>
+  <div class="actions" style="justify-content:flex-end">
+    <button class="btn primary">{{icon:ghost}} New private tab</button>
+  </div>
+</div></div>
+<div class="cap">Private palette. Screenshots of private tabs are blocked by default on device.</div>
+</figure>
+</div>
+</section>
+
+<!-- 6. Menu -->
+<section>
+<h2>6. Menu bottom sheet: light, dark</h2>
+<div class="pair">
+<figure>
+<div class="device phone shot" data-theme="light" id="menu-light">
+  <div class="page" style="padding-top:40px"><div class="fake-img"></div><h3>Old copper, slowly green</h3><p>Page content under the menu.</p></div>
+  <div class="scrim"></div>
+  <div class="sheet">
+    <div class="grab"></div>
+    <div class="sheet-top">
+      <button class="ibtn" aria-label="Back">{{icon:arrow-left}}</button>
+      <button class="ibtn disabled" aria-label="Forward">{{icon:arrow-right}}</button>
+      <button class="ibtn" aria-label="Reload">{{icon:rotate-cw}}</button>
+      <button class="ibtn" aria-label="Share">{{icon:share}}</button>
+      <button class="ibtn" aria-label="Bookmark">{{icon:bookmark}}</button>
+    </div>
+    <div class="menu-row">{{icon:plus}} New private tab</div>
+    <div class="menu-row">{{icon:history}} History</div>
+    <div class="menu-row">{{icon:bookmark}} Bookmarks</div>
+    <div class="menu-row">{{icon:download}} Downloads <span>2</span></div>
+    <div class="menu-row">{{icon:search}} Find in page</div>
+    <div class="menu-row">{{icon:monitor}} Desktop site <span>Off</span></div>
+    <div class="menu-row">{{icon:pin}} Pin to new tab</div>
+    <div class="menu-row">{{icon:settings}} Settings</div>
+  </div>
+</div>
+</figure>
+<figure>
+<div class="device phone shot" data-theme="dark" id="menu-dark">
+  <div class="page" style="padding-top:40px"><div class="fake-img"></div><h3>Old copper, slowly green</h3><p>Page content under the menu.</p></div>
+  <div class="scrim"></div>
+  <div class="sheet">
+    <div class="grab"></div>
+    <div class="sheet-top">
+      <button class="ibtn" aria-label="Back">{{icon:arrow-left}}</button>
+      <button class="ibtn" aria-label="Forward">{{icon:arrow-right}}</button>
+      <button class="ibtn" aria-label="Reload">{{icon:rotate-cw}}</button>
+      <button class="ibtn" aria-label="Share">{{icon:share}}</button>
+      <button class="ibtn" aria-label="Bookmark">{{icon:bookmark}}</button>
+    </div>
+    <div class="menu-row">{{icon:plus}} New private tab</div>
+    <div class="menu-row">{{icon:history}} History</div>
+    <div class="menu-row">{{icon:bookmark}} Bookmarks</div>
+    <div class="menu-row">{{icon:download}} Downloads</div>
+    <div class="menu-row">{{icon:settings}} Settings</div>
+  </div>
+</div>
+</figure>
+</div>
+</section>
+
+<!-- 7. Site sheet -->
+<section>
+<h2>7. Site sheet (tap the lock): light, dark</h2>
+<div class="pair">
+<figure>
+<div class="device phone shot" data-theme="light" id="site-light">
+  <div class="page" style="padding-top:40px"><div class="fake-img"></div><h3>Old copper, slowly green</h3></div>
+  <div class="scrim"></div>
+  <div class="sheet">
+    <div class="grab"></div>
+    <div class="site-head"><span class="i secure" style="width:32px;height:32px">{{icon:lock-keyhole}}</span><div><div class="big">example.com</div><div class="setting s" style="border:0;padding:0;min-height:0">Connection is secure (HTTPS)</div></div></div>
+    <div class="kv"><span class="i">{{icon:shield-check}}</span><div>Blocked requests<div class="muted">12 on this page</div></div></div>
+    <div class="kv"><span class="i">{{icon:shield}}</span><div>Block trackers on this site</div><span class="toggle"></span></div>
+    <div class="kv"><span class="i">{{icon:globe}}</span><div>Permissions<div class="muted">Location: ask</div></div></div>
+    <div class="menu-row danger" style="margin-top:8px">{{icon:trash-2}} Clear this site's data</div>
+  </div>
+</div>
+</figure>
+<figure>
+<div class="device phone shot" data-theme="dark" id="site-dark">
+  <div class="page" style="padding-top:40px"><div class="fake-img"></div><h3>Old copper, slowly green</h3></div>
+  <div class="scrim"></div>
+  <div class="sheet">
+    <div class="grab"></div>
+    <div class="site-head"><span class="i secure" style="width:32px;height:32px">{{icon:lock-keyhole}}</span><div><div class="big">example.com</div><div class="setting s" style="border:0;padding:0;min-height:0">Connection is secure (HTTPS)</div></div></div>
+    <div class="kv"><span class="i">{{icon:shield-check}}</span><div>Blocked requests<div class="muted">12 on this page</div></div></div>
+    <div class="kv"><span class="i">{{icon:shield-off}}</span><div>Block trackers on this site</div><span class="toggle off"></span></div>
+    <div class="kv"><span class="i">{{icon:globe}}</span><div>Permissions<div class="muted">Camera: blocked</div></div></div>
+    <div class="menu-row danger" style="margin-top:8px">{{icon:trash-2}} Clear this site's data</div>
+  </div>
+</div>
+</figure>
+</div>
+</section>
+
+<!-- 8. Library: history, bookmarks, downloads -->
+<section>
+<h2>8. Library: history, bookmarks, downloads</h2>
+<div class="pair">
+<figure>
+<div class="device phone shot" data-theme="light" id="history-light"><div class="col">
+  <div class="status"></div>
+  <div class="libhead"><button class="ibtn" aria-label="Back">{{icon:arrow-left}}</button><span class="title">History</span><button class="ibtn" aria-label="Search history">{{icon:search}}</button></div>
+  <div class="grow">
+    <div class="day">Today</div>
+    <div class="lrow"><span class="i">{{icon:history}}</span><div class="main"><div class="t">Example Domain</div><div class="s">example.com · 09:12</div></div></div>
+    <div class="lrow"><span class="i">{{icon:history}}</span><div class="main"><div class="t">Rye bread, step by step</div><div class="s">recipes.example · 08:40</div></div></div>
+    <div class="day">Yesterday</div>
+    <div class="lrow"><span class="i">{{icon:history}}</span><div class="main"><div class="t">Transit timetable</div><div class="s">transit.example · 19:03</div></div></div>
+    <div class="lrow"><span class="i">{{icon:history}}</span><div class="main"><div class="t">Setup guide</div><div class="s">example.com/docs · 14:22</div></div></div>
+  </div>
+</div></div>
+<div class="cap">History grouped by day, with search.</div>
+</figure>
+<figure>
+<div class="device phone shot" data-theme="light" id="bookmarks-light"><div class="col">
+  <div class="status"></div>
+  <div class="libhead"><button class="ibtn" aria-label="Back">{{icon:arrow-left}}</button><span class="title">Bookmarks</span><button class="ibtn" aria-label="New folder">{{icon:folder}}</button></div>
+  <div class="grow">
+    <div class="folder"><span class="i">{{icon:folder-open}}</span><div style="flex:1">Reading<div class="muted">3 items</div></div><span class="i muted">{{icon:chevron-right}}</span></div>
+    <div class="folder"><span class="i">{{icon:folder}}</span><div style="flex:1">Recipes<div class="muted">8 items</div></div><span class="i muted">{{icon:chevron-right}}</span></div>
+    <div class="folder"><span class="i">{{icon:bookmark}}</span><div style="flex:1">Example Domain<div class="muted">example.com</div></div></div>
+    <div class="folder"><span class="i">{{icon:bookmark}}</span><div style="flex:1">Transit timetable<div class="muted">transit.example</div></div></div>
+  </div>
+</div></div>
+<div class="cap">Bookmarks with folders.</div>
+</figure>
+<figure>
+<div class="device phone shot" data-theme="light" id="downloads-light"><div class="col">
+  <div class="status"></div>
+  <div class="libhead"><button class="ibtn" aria-label="Back">{{icon:arrow-left}}</button><span class="title">Downloads</span></div>
+  <div class="grow">
+    <div class="lrow"><span class="i">{{icon:file-down}}</span><div class="main"><div class="t">timetable-2027.pdf</div><div class="s">4.2 MB of 6.0 MB · 2 min left</div><div class="progress"><div style="width:70%"></div></div></div><button class="ibtn" aria-label="Pause">{{icon:pause}}</button></div>
+    <div class="lrow"><span class="i danger">{{icon:triangle-alert}}</span><div class="main"><div class="t">photo-gallery.zip</div><div class="s" style="color:var(--danger)">Failed: network lost</div><div class="progress err"><div style="width:40%"></div></div></div><button class="ibtn" aria-label="Retry">{{icon:refresh-cw}}</button></div>
+    <div class="lrow"><span class="i">{{icon:file-text}}</span><div class="main"><div class="t">rye-bread.pdf</div><div class="s">1.1 MB · Yesterday</div></div><button class="ibtn" aria-label="Open">{{icon:external-link}}</button></div>
+  </div>
+</div></div>
+<div class="cap">Progress, retry on failure, open when done.</div>
+</figure>
+</div>
+</section>
+
+<!-- 9. Settings -->
+<section>
+<h2>9. Settings: light, dark</h2>
+<div class="pair">
+<figure>
+<div class="device phone shot" data-theme="light" id="settings-light"><div class="col">
+  <div class="status"></div>
+  <div class="libhead"><button class="ibtn" aria-label="Back">{{icon:arrow-left}}</button><span class="title">Settings</span></div>
+  <div class="grow">
+    <div class="group-h">Search</div>
+    <div class="setting"><span class="i">{{icon:search}}</span><div class="main">Search engine<div class="s">Google</div></div><span class="val">Google</span></div>
+    <div class="setting"><span class="i">{{icon:search}}</span><div class="main">Online suggestions<div class="s">Sends what you type to Google</div></div><span class="toggle off"></span></div>
+    <div class="group-h">Appearance</div>
+    <div class="setting"><span class="i">{{icon:sun}}</span><div class="main">Theme</div><span class="val">Light</span></div>
+    <div class="setting"><span class="i">{{icon:layout-grid}}</span><div class="main">Address bar position</div><span class="val">Bottom</span></div>
+    <div class="group-h">Privacy</div>
+    <div class="setting"><span class="i">{{icon:shield}}</span><div class="main">Block ads and trackers</div><span class="toggle"></span></div>
+    <div class="setting"><span class="i">{{icon:eye-off}}</span><div class="main">Block screenshots in private tabs</div><span class="toggle"></span></div>
+  </div>
+</div></div>
+<div class="cap">Groups: Search, Appearance, Privacy, Downloads, Default browser, About.</div>
+</figure>
+<figure>
+<div class="device phone shot" data-theme="dark" id="settings-dark"><div class="col">
+  <div class="status"></div>
+  <div class="libhead"><button class="ibtn" aria-label="Back">{{icon:arrow-left}}</button><span class="title">Settings</span></div>
+  <div class="grow">
+    <div class="group-h">Downloads</div>
+    <div class="setting"><span class="i">{{icon:download}}</span><div class="main">Save to<div class="s">Downloads folder</div></div></div>
+    <div class="group-h">Default browser</div>
+    <div class="setting"><span class="i">{{icon:globe}}</span><div class="main">Set Ferrous as default<div class="s">Opens web links from other apps</div></div><span class="i muted">{{icon:chevron-right}}</span></div>
+    <div class="group-h">About</div>
+    <div class="setting"><span class="i">{{icon:info}}</span><div class="main">Version<div class="s">0.0.0-m0 (design preview)</div></div></div>
+  </div>
+</div></div>
+<div class="cap">Dark settings, lower groups.</div>
+</figure>
+</div>
+</section>
+
+<!-- 10. Errors -->
+<section>
+<h2>10. Errors: offline, DNS, certificate, crashed page</h2>
+<div class="pair">
+<figure>
+<div class="device phone shot" data-theme="light" id="err-offline-light"><div class="col"><div class="status"></div>
+  <div class="centered grow"><div class="ico">{{icon:wifi-off}}</div><h2>You are offline</h2><p>This page needs a connection. Your last page is still in the tab.</p><button class="btn primary">{{icon:refresh-cw}} Try again</button><div class="errbox"><b>What happened</b>The device has no network connection.</div></div>
+</div></div>
+<div class="cap">Offline (light).</div>
+</figure>
+<figure>
+<div class="device phone shot" data-theme="dark" id="err-dns-dark"><div class="col"><div class="status"></div>
+  <div class="centered grow"><div class="ico danger">{{icon:globe}}</div><h2>Site not found</h2><div class="domain">example-shop.test</div><p>The address could not be looked up. Check the spelling.</p><button class="btn primary">{{icon:search}} Search for this</button><div class="errbox"><b>What happened</b>DNS lookup failed.</div></div>
+</div></div>
+<div class="cap">DNS failure (dark).</div>
+</figure>
+<figure>
+<div class="device phone shot" data-theme="light" id="err-cert-light"><div class="col"><div class="status"></div>
+  <div class="centered grow"><div class="ico danger">{{icon:shield-alert}}</div><h2>This connection is not safe</h2><div class="domain">bank.example</div><p>The site's certificate is not valid, so Ferrous will not open it. Your data would not be private.</p><button class="btn primary">Go back</button><button class="btn danger">Clear this site's data</button><div class="errbox"><b>What happened</b>The certificate has expired.</div></div>
+</div></div>
+<div class="cap">Certificate error: always cancelled, no bypass.</div>
+</figure>
+<figure>
+<div class="device phone shot" data-theme="light" id="err-crash-light"><div class="col"><div class="status"></div>
+  <div class="centered grow"><div class="ico danger">{{icon:triangle-alert}}</div><h2>This page stopped working</h2><div class="domain">example.com/feed</div><p>The page ran out of memory and was closed. Other tabs are fine.</p><button class="btn primary">{{icon:refresh-cw}} Reload page</button></div>
+</div></div>
+<div class="cap">Crashed renderer: one tab fails, the app keeps going.</div>
+</figure>
+</div>
+</section>
+
+<!-- 11. First run -->
+<section>
+<h2>11. First run (one skippable screen): light, dark</h2>
+<div class="pair">
+<figure>
+<div class="device phone shot firstrun" data-theme="light" id="firstrun-light"><div class="col"><div class="status"></div>
+  <div class="grow" style="padding:24px;display:flex;flex-direction:column;gap:16px">
+    <h2 class="title" style="font:var(--type-title)">Set up Ferrous</h2>
+    <p style="color:var(--text-muted)">Two quick choices. You can change both later in Settings.</p>
+    <div class="opt sel"><b>Address bar at the bottom</b><span>Easier to reach with one hand.</span></div>
+    <div class="opt"><b>Address bar at the top</b><span>Like most desktop browsers.</span></div>
+    <div class="opt sel"><b>Make Ferrous my default browser</b><span>Opens web links from other apps.</span></div>
+    <div style="margin-top:auto;display:flex;justify-content:space-between;align-items:center"><button class="btn text">Skip</button><button class="btn primary">Continue</button></div>
+  </div>
+</div></div>
+<div class="cap">First run (light).</div>
+</figure>
+<figure>
+<div class="device phone shot firstrun" data-theme="dark" id="firstrun-dark"><div class="col"><div class="status"></div>
+  <div class="grow" style="padding:24px;display:flex;flex-direction:column;gap:16px">
+    <h2 style="font:var(--type-title)">Set up Ferrous</h2>
+    <p style="color:var(--text-muted)">Two quick choices. You can change both later in Settings.</p>
+    <div class="opt sel"><b>Address bar at the bottom</b><span>Easier to reach with one hand.</span></div>
+    <div class="opt"><b>Address bar at the top</b><span>Like most desktop browsers.</span></div>
+    <div class="opt"><b>Make Ferrous my default browser</b><span>Opens web links from other apps.</span></div>
+    <div style="margin-top:auto;display:flex;justify-content:space-between;align-items:center"><button class="btn text">Skip</button><button class="btn primary">Continue</button></div>
+  </div>
+</div></div>
+<div class="cap">First run (dark).</div>
+</figure>
+</div>
+</section>
+
+<!-- 12. Tablet -->
+<section>
+<h2>12. Tablet (600 dp and wider): light, dark</h2>
+<div class="pair">
+<figure>
+<div class="device tablet shot" data-theme="light" id="tablet-browse-light"><div class="col">
+  <div class="tabstrip">
+    <div class="tab active"><span>Example Domain</span><span class="i" style="width:16px;height:16px">{{icon:x}}</span></div>
+    <div class="tab"><span>Rye bread</span><span class="i" style="width:16px;height:16px">{{icon:x}}</span></div>
+    <div class="tab"><span>Transit timetable</span><span class="i" style="width:16px;height:16px">{{icon:x}}</span></div>
+    <button class="ibtn" style="width:36px;height:36px" aria-label="New tab">{{icon:plus}}</button>
+  </div>
+  <div class="topbar">
+    <button class="ibtn" aria-label="Back">{{icon:arrow-left}}</button>
+    <button class="ibtn disabled" aria-label="Forward">{{icon:arrow-right}}</button>
+    <button class="ibtn" aria-label="Reload">{{icon:rotate-cw}}</button>
+    <div class="urlbar" style="margin:0 8px;flex:1;height:40px"><div class="gauge" style="width:100%"></div><span class="i secure">{{icon:lock}}</span><div class="host">example.com</div><span class="kbd-hint">Ctrl+L</span></div>
+    <button class="ibtn" aria-label="Tabs">{{icon:copy}}</button>
+    <button class="ibtn" aria-label="Menu">{{icon:ellipsis-vertical}}</button>
+  </div>
+  <div class="grow page" style="padding:24px 48px"><div class="fake-img" style="height:200px"></div><h3>Old copper, slowly green</h3><p>Tablet layout: a top tab strip and toolbar. Ctrl+T, Ctrl+W, Ctrl+L, Ctrl+Tab and Ctrl+F are supported.</p></div>
+  <div class="popover" style="top:96px;right:24px">
+    <div class="sheet-top" style="padding:0 4px 8px">
+      <button class="ibtn" aria-label="Back">{{icon:arrow-left}}</button>
+      <button class="ibtn" aria-label="Reload">{{icon:rotate-cw}}</button>
+      <button class="ibtn" aria-label="Share">{{icon:share}}</button>
+      <button class="ibtn" aria-label="Bookmark">{{icon:bookmark}}</button>
+    </div>
+    <div class="menu-row" style="min-height:48px;font-size:16px">{{icon:plus}} New private tab</div>
+    <div class="menu-row" style="min-height:48px">{{icon:history}} History</div>
+    <div class="menu-row" style="min-height:48px">{{icon:text-search}} Find in page</div>
+    <div class="menu-row" style="min-height:48px">{{icon:settings}} Settings</div>
+  </div>
+</div></div>
+<div class="cap">Tablet, light, with menu popover.</div>
+</figure>
+<figure>
+<div class="device tablet shot" data-theme="dark" id="tablet-newtab-dark"><div class="col">
+  <div class="tabstrip">
+    <div class="tab active"><span>New tab</span></div>
+    <div class="tab"><span>Example Domain</span></div>
+    <button class="ibtn" style="width:36px;height:36px" aria-label="New tab">{{icon:plus}}</button>
+  </div>
+  <div class="topbar"><button class="ibtn" aria-label="Back">{{icon:arrow-left}}</button><button class="ibtn disabled" aria-label="Forward">{{icon:arrow-right}}</button><div class="urlbar" style="margin:0 8px;flex:1;height:40px"><div class="host"><span>Search or type a URL</span></div></div><button class="ibtn" aria-label="Menu">{{icon:ellipsis-vertical}}</button></div>
+  <div class="newtab" style="padding:24px 48px">
+    <div class="searchbox">{{icon:search}}Search or type a URL</div>
+    <div class="grid4" style="grid-template-columns:repeat(6,1fr)">
+      <div class="site"><div class="tile">E</div><div class="lbl">Example</div></div>
+      <div class="site"><div class="tile">W</div><div class="lbl">Wiki</div></div>
+      <div class="site"><div class="tile">N</div><div class="lbl">News notes</div></div>
+      <div class="site"><div class="tile">M</div><div class="lbl">Maps</div></div>
+      <div class="site"><div class="tile">B</div><div class="lbl">Bank</div></div>
+      <div class="site"><div class="tile">T</div><div class="lbl">Transit</div></div>
+    </div>
+  </div>
+</div></div>
+<div class="cap">Tablet, dark, 6-column pinned grid.</div>
+</figure>
+</div>
+</section>
+</main>
+</body>
+</html>

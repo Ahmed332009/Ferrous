@@ -1,0 +1,67 @@
+/* Ferrous design tokens. Source of truth: PLAN.md section 2.
+   Screens use only these variables. No hard-coded colors or sizes in screens. */
+
+@font-face {
+  font-family: "Atkinson Hyperlegible Next";
+  src: url("fonts/atkinson-hyperlegible-next-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-display: block;
+}
+@font-face {
+  font-family: "Atkinson Hyperlegible Next";
+  src: url("fonts/atkinson-hyperlegible-next-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-display: block;
+}
+
+:root {
+  /* spacing (dp) */
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-6: 24px; --space-8: 32px;
+  /* touch target */
+  --touch-min: 48px;
+  /* radius */
+  --radius-bar: 999px; --radius-sheet: 24px; --radius-card: 16px; --radius-row: 0px;
+  /* type (sp) */
+  --type-title: 700 22px/28px "Atkinson Hyperlegible Next", sans-serif;
+  --type-section: 700 16px/24px "Atkinson Hyperlegible Next", sans-serif;
+  --type-body: 400 16px/24px "Atkinson Hyperlegible Next", sans-serif;
+  --type-label: 400 13px/18px "Atkinson Hyperlegible Next", sans-serif;
+  /* motion */
+  --motion-press: 120ms; --motion-sheet: 220ms;
+  /* phone/tablet breakpoint (dp) */
+  --bp-tablet: 600px;
+}
+
+/* Light */
+[data-theme="light"] {
+  --background: #FAFBFB; --surface: #FFFFFF; --text: #16201F; --text-muted: #5C6B69;
+  --accent: #0F766E; --on-accent: #FFFFFF; --danger: #A8431C;
+  --divider: rgba(22, 32, 31, 0.12);
+  --scrim: rgba(22, 32, 31, 0.32);
+  --shadow: 0 -4px 16px rgba(22, 32, 31, 0.12);
+  --accent-tint: rgba(15, 118, 110, 0.14);
+  --page: #EEF2F1; /* preview backdrop only, not a product token */
+  color-scheme: light;
+}
+/* Dark */
+[data-theme="dark"] {
+  --background: #121817; --surface: #1C2423; --text: #E8EFEE; --text-muted: #9BABA8;
+  --accent: #4FC3B1; --on-accent: #0B1816; --danger: #F08A5D;
+  --divider: rgba(232, 239, 238, 0.12);
+  --scrim: rgba(0, 0, 0, 0.5);
+  --shadow: 0 -4px 16px rgba(0, 0, 0, 0.4);
+  --accent-tint: rgba(79, 195, 177, 0.18);
+  --page: #0B0F0E;
+  color-scheme: dark;
+}
+/* Private (dark-violet palette for private tabs) */
+[data-theme="private"] {
+  --background: #1D1524; --surface: #2A1F33; --text: #F1EAF7; --text-muted: #B8A9C6;
+  --accent: #C9A7FF; --on-accent: #1D1524; --danger: #F08A5D;
+  --divider: rgba(241, 234, 247, 0.12);
+  --scrim: rgba(0, 0, 0, 0.5);
+  --shadow: 0 -4px 16px rgba(0, 0, 0, 0.4);
+  --accent-tint: rgba(201, 167, 255, 0.18);
+  --page: #120C18;
+  color-scheme: dark;
+}
